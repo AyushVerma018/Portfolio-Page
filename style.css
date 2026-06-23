@@ -527,7 +527,7 @@ a:hover{
 }
 
 .skills-buttons{
-    width: 550px;
+    width: 600px;
     height: 80px;
     display: flex;
     justify-content: space-evenly;
@@ -699,7 +699,7 @@ a:hover{
 
 
 .blog-card {
-    height: 450px;
+    height: 480px;
     background-color:  rgba(0, 0, 0, 0.5); 
     border-radius: 16px;
     overflow: hidden;
